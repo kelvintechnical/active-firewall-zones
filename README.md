@@ -1,11 +1,11 @@
 # Lab: Inspecting Active Firewall Zones — Production Bindings and Drift
 
-**Series:** linux-ops-mastery — RHCSA Firewall
-**Subjects covered:** `firewall-cmd --get-active-zones`, `--get-default-zone`, `--list-all` scoped per active zone, runtime vs `--permanent` comparisons, correlating **interfaces** and **sources** to policy, service/port inventory under real bindings
-**Career arcs covered:** RHCSA (verify tasks post-reboot), RHCE (assertions in playbooks), SRE (on-call “why is this NIC wide open?”), DevOps (config drift hunting), AI/MLOps (multi-NIC training nodes)
-**Prerequisite:** Lab **firewalld-zones** (vocabulary) — this lab is the **ops audit** companion, not the catalog tour
-**Time Estimate:** 30 to 45 minutes
-**Difficulty arc:** Task 1 health + default · 2–3 parse active map · 4 per-zone deep inventory · 5 drift runtime vs permanent · 6 capstone report + cleanup
+- **Series:** linux-ops-mastery — RHCSA Firewall
+- **Subjects covered:** `firewall-cmd --get-active-zones`, `--get-default-zone`, `--list-all` scoped per active zone, runtime vs `--permanent` comparisons, correlating **interfaces** and **sources** to policy, service/port inventory under real bindings
+- **Career arcs covered:** RHCSA (verify tasks post-reboot), RHCE (assertions in playbooks), SRE (on-call “why is this NIC wide open?”), DevOps (config drift hunting), AI/MLOps (multi-NIC training nodes)
+- **Prerequisite:** Lab **firewalld-zones** (vocabulary) — this lab is the **ops audit** companion, not the catalog tour
+- **Time Estimate:** 30 to 45 minutes
+- **Difficulty arc:** Task 1 health + default · 2–3 parse active map · 4 per-zone deep inventory · 5 drift runtime vs permanent · 6 capstone report + cleanup
 
 ---
 
